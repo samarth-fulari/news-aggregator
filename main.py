@@ -1,8 +1,5 @@
 import requests
-
-API_KEY = "308d9dcd0b0d9b0428350da357a07f53"
-
-url = f"https://gnews.io/api/v4/top-headlines?apikey={API_KEY}"
+from config import url, API_KEY
 
 def main():
     try:
