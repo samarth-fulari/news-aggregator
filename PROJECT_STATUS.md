@@ -6,14 +6,42 @@
 
 ## Completed
 
-- Project created
-- Connected to the GNews API
-- Successfully fetched top headlines
-- Parsed JSON response
-- Displayed article details in the terminal
-- Added exception handling for network errors
-- Added HTTP status code validation
-- Refactored the application into a `main()` function
+### Application
+
+- Project created.
+- Connected to the GNews API.
+- Successfully fetched top headlines.
+- Parsed JSON responses.
+- Displayed article details in the terminal.
+- Added exception handling for network errors.
+- Added HTTP status code validation.
+- Refactored the application into a `main()` function.
+- Separated configuration from application logic.
+- Moved the API key out of the main application code.
+- Added `config.example.py` as a configuration template.
+- Added user-friendly handling for unsuccessful API requests.
+
+### Documentation
+
+- Created `README.md`.
+- Created `LEARNING.md`.
+- Created `PROJECT_STATUS.md`.
+- Created `CHANGELOG.md`.
+- Created `journal.md`.
+
+### Git & GitHub
+
+- Initialized a Git repository.
+- Learned tracked and untracked files.
+- Learned the Git staging area.
+- Added a `.gitignore` file.
+- Excluded `__pycache__/` and `.pyc` files.
+- Excluded the local `config.py` containing the API key.
+- Created meaningful Git commits.
+- Learned how to restore changes using Git.
+- Created a GitHub repository.
+- Connected the local repository to GitHub.
+- Pushed the project and commit history to GitHub.
 
 ## Current Features
 
@@ -25,28 +53,19 @@
   - URL
 - Handles network-related exceptions.
 - Handles unsuccessful HTTP responses.
+- Keeps the API key outside the tracked source code.
 
-## Next Milestone
+## Current Project Structure
 
-- Improve user experience.
-- Add support for searching news.
-- Add support for categories and countries.
-- Improve output formatting.
-
-## Known Issues
-
-- No user menu.
-- No logging.
-- No database.
-- No configuration file.
-- No automated tests.
-
-## Future Features
-
-- Search news by keyword.
-- Filter by category.
-- Filter by country.
-- Save articles locally.
-- FastAPI backend.
-- Database integration.
-- Deployment.
+```text
+News-Aggregator/
+├── main.py
+├── helper.py
+├── config.py
+├── config.example.py
+├── .gitignore
+├── README.md
+├── CHANGELOG.md
+├── LEARNING.md
+├── PROJECT_STATUS.md
+└── journal.md
