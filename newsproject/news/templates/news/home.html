@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>News Aggregator</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 900px;
+            margin: 40px auto;
+        }
+        article {
+            padding: 20px;
+            margin-bottom: 20px;
+            border: 1px solid #ddd;
+        }
+    </style>
+</head>
+<body>
+    <h1>News Aggregator</h1>
+
+<form method="get">
+    <input type="text" name="q" placeholder="Search news" value="{{ query }}">
+    <button type="submit">Search</button>
+</form>
+
+<nav>
+    <a href="/sports/">Sports</a>
+    <a href="/technology/">Technology</a>
+    <a href="/business/">Business</a>
+    <a href="/entertainment/">Entertainment</a>
+    
+</nav>
+
+
+    {% if error %}
+        <p>{{ error }}</p>
+    {% endif %}
+
+    {% for article in articles %}
+    <article>
+        <h2>{{ article.title }}</h2>
+        <p>{{ article.description }}</p>
+        <p>{{ article.publishedAt }}</p>
+        <a href="{{ article.url }}" target="_blank">Read Article</a>
+        <a href="/bookmark/?url={{article.url}}">Bookmark</a>
+    </article>
+    <hr>
+    {% endfor %}
+</body>
+</html>

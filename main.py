@@ -1,5 +1,5 @@
 import requests
-from config import url, API_KEY
+from newsproject.config import url, API_KEY
 
 def main():
     try:
